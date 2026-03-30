@@ -1,0 +1,7 @@
+warehouse/
+spark-ivy/
+.venv/
+__pycache__/
+*.parquet
+*.crc
+.DS_Store
